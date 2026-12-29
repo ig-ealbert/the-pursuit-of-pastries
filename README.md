@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This is my fourth fantasy novel! It's the sequel to [Grime and Government}(https://github.com/ig-ealbert/grime-and-government), which is the sequel to [Detective Dameon](https://github.com/ig-ealbert/detective-dameon) and [Advent of Adventure](https://github.com/ig-ealbert/advent-of-adventure). The story, characters, and world will make more sense if you've read the other novels first.
+This is my fourth fantasy novel! It's the sequel to [Grime and Government](https://github.com/ig-ealbert/grime-and-government), which is the sequel to [Detective Dameon](https://github.com/ig-ealbert/detective-dameon) and [Advent of Adventure](https://github.com/ig-ealbert/advent-of-adventure). The story, characters, and world will make more sense if you've read the other novels first.
 
 ## Legal Stuff
 
